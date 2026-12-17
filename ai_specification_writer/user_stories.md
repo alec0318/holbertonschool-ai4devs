@@ -86,6 +86,7 @@ As a passenger, I want to be offered a backup driver if mine cancels so that I s
 **Acceptance Criteria**:
 - A cancellation automatically triggers a search for drivers on the same route and arrival time.
 - The passenger can request a seat from the suggested list in one tap.
+- If no backup driver is found, the passenger is told immediately.
 
 **Priority**: Medium
 
@@ -95,6 +96,7 @@ As a passenger, I want to share my trip with a trusted contact so that someone k
 **Acceptance Criteria**:
 - Passenger sends a tracking link to a contact of their choice.
 - The link shows the driver's name, vehicle and live location, and expires when the ride ends.
+- Passenger can stop sharing at any time.
 
 **Priority**: Medium
 
@@ -104,6 +106,7 @@ As an employee or student, I want to limit matches to my organization so that I 
 **Acceptance Criteria**:
 - User joins an organization by verifying an email address on its domain.
 - When the filter is on, only verified members of that organization appear in results.
+- User can turn the filter off at any time.
 
 **Priority**: Low
 
@@ -113,5 +116,6 @@ As a commuter, I want to see the money and CO2 I have saved so that I stay motiv
 **Acceptance Criteria**:
 - A dashboard shows estimated savings per ride and in total.
 - Only completed rides are counted.
+- Totals update after each completed ride.
 
 **Priority**: Low
