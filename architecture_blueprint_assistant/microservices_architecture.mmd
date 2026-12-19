@@ -1,0 +1,23 @@
+graph TD
+  A[API Gateway] --> B[Auth Service]
+  A --> C[Ride Matching Service]
+  A --> D[Payment Service]
+  A --> E[Notification Service]
+  A --> F[Tracking Service]
+  A --> G[Ratings Service]
+  A --> H[Analytics Service]
+  C -->|verify user| B
+  C -->|driver cancelled| E
+  C -->|ride confirmed| D
+  F -->|arrival and delay events| E
+  D -->|payment receipts| E
+  G -->|rating updates| C
+  C -->|ride events| H
+  D -->|payment events| H
+  F -->|trip data| H
+  B --> B1[(Auth DB)]
+  C --> C1[(Ride DB)]
+  D --> D1[(Payment DB)]
+  F --> F1[(Location Store)]
+  G --> G1[(Ratings DB)]
+  H --> H1[(Analytics DB)]
