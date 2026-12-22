@@ -1,0 +1,28 @@
+languages:
+  python:
+    style_guide: "black"
+    type_hints: true
+    docstrings: "google"
+    test_framework: "pytest"
+  javascript:
+    style_guide: "airbnb"
+    semicolons: true
+    test_framework: "jest"
+  markdown:
+    line_length: 100
+    headings: "sentence case"
+
+workflows:
+  code_review:
+    enabled: true
+    focus_areas: ["security", "performance", "readability"]
+    checklist:
+      - "Inputs are validated at trust boundaries"
+      - "Errors are handled, not swallowed"
+      - "New logic has a test"
+  doc_generator:
+    enabled: true
+    targets: ["README.md", "docstrings"]
+    rules:
+      - "Document the why, not the what"
+      - "Include one runnable usage example"
